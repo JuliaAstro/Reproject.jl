@@ -15,5 +15,5 @@ PythonCall = "0.8, 0.9"
 # Temporary until releases with the required changes are registered; keep in
 # sync with the root Project.toml.
 [sources]
-FITSFiles = {url = "https://github.com/JuliaAstro/FITSFiles.jl", rev = "hdu-size"}
+FITSFiles = {url = "https://github.com/JuliaAstro/FITSFiles.jl"}
 FITSWCS = {url = "https://github.com/JuliaAstro/FITSWCS.jl"}

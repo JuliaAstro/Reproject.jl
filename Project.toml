@@ -12,18 +12,13 @@ FITSWCS = "b9a10f0d-c86c-4e01-8e2e-1f1d7c5fb3f2"
 Interpolations = "a98d9a8b-a2ab-59e6-89dd-64a1c18fca59"
 SkyCoords = "fc659fc5-75a3-5475-a2ea-3da92c065361"
 
-# Temporary until releases with the required changes are registered
-# (FITSWCS is not registered yet and FITSFiles needs an unreleased version).
-# Requires Julia 1.11+ to take effect.
 [sources]
-FITSFiles = {url = "https://github.com/JuliaAstro/FITSFiles.jl", rev = "hdu-size"}
+FITSFiles = {url = "https://github.com/JuliaAstro/FITSFiles.jl"}
 FITSWCS = {url = "https://github.com/JuliaAstro/FITSWCS.jl"}
-# The registered SkyCoords caps its Makie extension below the pre-release
-# Makie 0.25 used by the docs; this branch widens it.
-SkyCoords = {url = "https://github.com/JuliaAstro/SkyCoords.jl", rev = "makie-v0.25"}
+SkyCoords = {rev = "makie-v0.25", url = "https://github.com/JuliaAstro/SkyCoords.jl"}
 
 [compat]
-FITSFiles = "0.4"
+FITSFiles = "0.3"
 FITSWCS = "0.1"
 Interpolations = "0.13, 0.14, 0.15, 0.16"
 SkyCoords = "0.4, 1, 2"
